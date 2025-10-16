@@ -1,0 +1,168 @@
+/* General Layout */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to bottom, #3c1a03, #1c0b02);
+  color: #fff;
+  overflow-x: hidden;
+  position: relative;
+}
+
+header {
+  text-align: center;
+  padding: 1rem;
+  font-family: "Fredoka One", cursive;
+  background: rgba(255, 153, 0, 0.15);
+  color: #ffb347;
+  text-shadow: 0 0 5px #ff7b00;
+  letter-spacing: 1px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.pumpkin-area {
+  position: relative;
+  margin-top: 2rem;
+}
+
+.pumpkin {
+  position: relative;
+  width: 280px;
+  height: 280px;
+  margin: auto;
+  animation: float 3s ease-in-out infinite;
+  filter: drop-shadow(0 0 20px rgba(255, 136, 0, 0.5));
+}
+
+.pumpkin img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+/* Buttons */
+.buttons {
+  margin-top: 1.5rem;
+}
+
+button {
+  background: #ff7b00;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  margin: 0.5rem;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #ffa63a;
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #ffae42;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  margin: 2rem auto;
+  border-radius: 20px;
+  padding: 1rem;
+  width: 90%;
+  max-width: 800px;
+}
+
+.tab {
+  margin: 1rem;
+  flex: 1 1 150px;
+}
+
+.options {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.option {
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+  border: 2px solid #ffb347;
+  background: rgba(255, 255, 255, 0.15);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.option:hover {
+  transform: scale(1.1);
+  border-color: #fff;
+}
+
+footer {
+  text-align: center;
+  font-size: 0.9rem;
+  padding: 1rem;
+  opacity: 0.7;
+}
+
+/* Floating animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* 🍂 Falling Leaves Animation */
+.leaves-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.leaf {
+  position: absolute;
+  top: -10%;
+  font-size: 24px;
+  color: #ffb347;
+  animation: fall linear infinite;
+  opacity: 0.8;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0.3;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 700px) {
+  .controls {
+    flex-direction: column;
+    align-items: center;
+  }
+  .pumpkin {
+    width: 200px;
+    height: 200px;
+  }
+}
