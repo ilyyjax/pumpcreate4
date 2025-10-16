@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PumpCreate 🎃</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>🎃 PumpCreate</h1>
+  </header>
+
+  <main>
+    <section class="pumpkin-area">
+      <div class="leaves-bg"></div>
+      <div class="pumpkin" id="pumpkin">
+        <img id="pumpkin-base" src="https://i.imgur.com/VC8L6ZP.png" alt="Pumpkin Base">
+        <img id="pumpkin-face" alt="Pumpkin Face">
+        <img id="pumpkin-accessory" alt="Pumpkin Accessory">
+      </div>
+      <div class="buttons">
+        <button id="randomBtn">🎲 Random Pumpkin</button>
+        <button id="downloadBtn">⬇️ Download My Pumpkin</button>
+      </div>
+    </section>
+
+    <section class="controls">
+      <div class="tab">
+        <h2>Face</h2>
+        <div id="faceOptions" class="options"></div>
+      </div>
+
+      <div class="tab">
+        <h2>Accessories</h2>
+        <div id="accessoryOptions" class="options"></div>
+      </div>
+
+      <div class="tab">
+        <h2>Background</h2>
+        <div id="backgroundOptions" class="options"></div>
+      </div>
+
+      <div class="tab">
+        <h2>Pumpkin Color</h2>
+        <input type="color" id="colorPicker" value="#f77b00" />
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 PumpCreate 🎃 — Made with Autumn Magic</p>
+  </footer>
+
+  <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
